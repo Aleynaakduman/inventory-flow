@@ -1,0 +1,82 @@
+.sidebar {
+    min-height: 100vh;
+    width: 15%;
+    background-color: #0B1220;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+
+.sidebar-text {
+    color: #38BDF8;
+    font-size: 18px;
+
+
+}
+
+.sidebar-text h3 {
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.solid {
+    height: 1px;
+    width: 100%;
+    background-color: #e5e7eb32;
+    margin-top: 15px;
+
+}
+
+.sidebar-content .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 10px;
+    margin-top: 20px;
+
+
+}
+
+
+.menu a:hover {
+    background-color: #1f2937;
+    border-radius: 5px;
+
+}
+
+
+.menu a {
+    text-decoration: none;
+    color: #E5E7EB;
+    font-size: 20px;
+    display: block;
+    padding: 5px;
+}
+
+.flex {
+    flex: 1;
+}
+
+.sidebar-end {
+    margin: 8px;
+    padding: 8px;
+}
+
+.card {
+    background-color: #243447;
+    color: #e5e7eb;
+    border-radius: 5px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    
+
+}
+
+.icon-end {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #93c5fd;
+    font-size: 18px;
+}

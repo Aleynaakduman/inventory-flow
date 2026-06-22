@@ -1,0 +1,22 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+
+}
+
+
+.app-container{
+  display: flex;
+
+}
+
+.main{
+  width: 85%;
+  
+}
+
+body {
+    background-color: #0F172A;
+}
+
