@@ -36,6 +36,12 @@
     color: #6B7280;
 }
 
+.right-nav{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
 .right-nav input {
     background-color: #334056;
     border: 1px solid #334155;
@@ -51,4 +57,11 @@
 .right-nav input:focus {
     width: 250px;
     outline: none;
+}
+
+.nav-icon{
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+   
 }

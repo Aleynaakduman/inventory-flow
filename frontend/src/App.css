@@ -2,17 +2,22 @@
   margin: 0%;
   padding: 0%;
   box-sizing: border-box;
+  
 
 }
 
 
 .app-container{
   display: flex;
+  
+ 
 
 }
 
 .main{
   width: 85%;
+ 
+  
   
 }
 
@@ -20,3 +25,86 @@ body {
     background-color: #0F172A;
 }
 
+
+/*Açık Tema Kodları*/
+
+.light .navbar{
+background: #ffffff;
+}
+
+.light .sidebar{
+  background: #f1f5f9;
+color: #1e293b;
+}
+
+
+.light .sidebar-text {
+   color: #1e293b;
+   
+
+}
+
+.light .menu a{
+  color:  #334155;
+}
+
+.light .sidebar a:hover {
+  color: #0f172a;
+   background: #e2e8f0;
+}
+
+.light .sidebar-end .card{
+  background-color: #cbd5e1 ;
+  color: #1e293b;
+}
+.app-container.light {
+  background-color: #F8F9FA;
+ 
+}
+
+
+.light .card-home1{
+  background-color: #bfdbfe;
+
+}
+.light .content-home{
+      color: #000;
+}
+
+.light .card-home1 p,
+.light .card-home2 p,
+.light .card-home3 p {
+  color: #94a3b8;
+}
+
+.light .card-home2{
+  background-color: #fef3c7;
+
+}
+
+
+.light .card-home3{
+  background-color: #fecaca;
+
+}
+
+.light .nav-icon{
+  color: #000;
+}
+
+.light .right-nav input{
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+
+.light .nav-content h3{
+color: #334155;
+}
+
+.light .icon-end{
+  color: #F97316;
+}
+
+.light .solid{
+  background-color: #94a3b8;
+}

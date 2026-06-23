@@ -3,21 +3,23 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Navbar from './components/Navbar/Navbar'
 import Sidebar from './components/Sidebar/Sidebar'
 import Home from './pages/Home';
+import {useState} from 'react'
 function App() {
 
+  const [dark , setDark] = useState(true)
 
   return (
     <>
       <BrowserRouter>
-        <div className="app-container">
+        <div className={`app-container  ${dark ? "dark" : "light"}`}>
           <Sidebar />
 
           <div className="main">
-            <Navbar />
+            <Navbar dark={dark} setDark={setDark} />
 
 
             <Routes>
-              <Route path='/home' element={<Home />} />
+              <Route path='/home' element={<Home dark={dark} />} />
             </Routes>
 
           </div>
