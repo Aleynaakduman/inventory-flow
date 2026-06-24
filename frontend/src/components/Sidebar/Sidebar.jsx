@@ -18,7 +18,7 @@ const Sidebar = () => {
             </li>
 
             <li>
-                <Link>Ürünler</Link>
+                <Link to="/product">Ürünler</Link>
             </li>
 
 

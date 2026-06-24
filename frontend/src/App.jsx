@@ -4,6 +4,7 @@ import Navbar from './components/Navbar/Navbar'
 import Sidebar from './components/Sidebar/Sidebar'
 import Home from './pages/Home';
 import {useState} from 'react'
+import Product from './pages/Product';
 function App() {
 
   const [dark , setDark] = useState(true)
@@ -20,6 +21,7 @@ function App() {
 
             <Routes>
               <Route path='/home' element={<Home dark={dark} />} />
+              <Route path='/product' element={<Product/>} />
             </Routes>
 
           </div>

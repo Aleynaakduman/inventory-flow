@@ -16,6 +16,7 @@
 
 .main{
   width: 85%;
+  margin-left: 250px;
  
   
   
@@ -107,4 +108,22 @@ color: #334155;
 
 .light .solid{
   background-color: #94a3b8;
+}
+
+
+/*Ürünler sayfası aydınlı tema*/
+
+.light .card-product{
+  border: 1px solid #75737399;
+  border-radius: 5px;
+}
+
+.light .product-content{
+    margin: 10px;
+    line-height: 25px;
+    color: #000;
+}
+
+.light .product-content .kategori {
+    color: rgba(101, 100, 100, 0.748);
 }
